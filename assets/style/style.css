@@ -15,6 +15,11 @@
     --color-roxo: #7c5e99;            
 }
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
 *{
     padding: 0;
     margin: 0;
@@ -113,6 +118,15 @@ header:hover .navbar::after {
 
 .menu{
     display: flex;
+}
+
+.btn-menu {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 34px;
+    color: var(--color-vermelho);
+    cursor: pointer;
 }
 
 /* Rever */
@@ -590,18 +604,53 @@ footer p{
     .navbar{
         align-items: center;
     }
-    .navbar .logo h1{
-        display: none;
+  
+    .navbar {
+        justify-content: space-between;
     }
 
+    .navbar .logo h1 {
+        font-size: 22px;
+    }
 
+    .btn-menu {
+        display: block;
+    }
 
-  
-    .menu li a{
-        margin: 10px;
-        font-size: 15px;
-        font-weight: 900;
-        margin-top: 30px;
+    /* o menu fica escondido até clicar no botão */
+    .menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--color-branco);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    }
+
+    .menu.aberto {
+        display: block;
+    }
+
+    .menu ul {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .menu li {
+        float: none;
+    }
+
+    .menu li a {
+        display: block;
+        margin: 0;
+        padding: 14px 20px;
+        font-size: 18px;
+    }
+
+    /* a barra lateral só funciona com mouse (hover), então some no celular */
+    .social {
+        display: none;
     }
 
     footer .social-icons a{
