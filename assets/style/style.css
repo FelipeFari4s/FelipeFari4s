@@ -311,6 +311,76 @@ main .Sobre{
     color: var(--color-vermelho-claro);
 }
 
+/* habilidades */
+.habilidades{
+    padding: 80px 50px;
+    background-color: var(--color-branco);
+    text-align: center;
+    width: 100%;
+}
+
+.habilidades h2{
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: var(--color-vermelho);
+}
+
+.habilidades-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* cada grupo tem a sua cor */
+.grupo:nth-child(1){ --cor: var(--color-vermelho-claro); }
+.grupo:nth-child(2){ --cor: var(--color-roxo); }
+.grupo:nth-child(3){ --cor: var(--color-verde); }
+
+.grupo{
+    --cor-escura: color-mix(in srgb, var(--cor) 75%, black);
+    flex: 1 1 280px;
+    padding: 30px;
+    background-color: var(--color-branco);
+    border: 1px solid #ddd;
+    border-top: 6px solid var(--cor);
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    transition: 0.3s;
+}
+
+.grupo:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px color-mix(in srgb, var(--cor) 30%, transparent);
+}
+
+.grupo h3{
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: var(--cor-escura);
+}
+
+.tags li{
+    padding: 6px 14px;
+    background-color: color-mix(in srgb, var(--cor) 14%, white);
+    border: 1px solid var(--cor);
+    border-radius: 999px;
+    color: var(--cor-escura);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 15px;
+    transition: 0.2s;
+    margin-bottom: 10px;
+}
+
+.tags li:hover{
+    background-color: var(--cor-escura);
+    color: var(--color-branco);
+    transform: translateY(-2px);
+}
+
 
 /*tarefas*/
 .projetos{
@@ -538,6 +608,11 @@ footer p{
     .card{
         width: 99%;
         margin-bottom: 30px;
+    }
+
+/*Habilidades*/
+    .habilidades{
+        padding: 30px 20px;
     }
 /*Projetos*/
 
