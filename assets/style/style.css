@@ -381,6 +381,102 @@ main .Sobre{
     transform: translateY(-2px);
 }
 
+/* experiência e formação */
+.experiencia{
+    padding: 80px 50px;
+    background-color: #f1f1f1;
+    text-align: center;
+    width: 100%;
+}
+
+.experiencia h2{
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: var(--color-vermelho);
+}
+
+.linha-tempo{
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    padding-left: 40px;
+    list-style: none;
+    text-align: left;
+}
+
+/* a linha vertical */
+.linha-tempo::before{
+    content: "";
+    position: absolute;
+    left: 11px;
+    top: 8px;
+    bottom: 8px;
+    width: 3px;
+    background-color: var(--color-cinza-medio);
+}
+
+.marco:nth-child(1){ --cor: var(--color-vermelho-claro); }
+.marco:nth-child(2){ --cor: var(--color-roxo); }
+.marco:nth-child(3){ --cor: var(--color-verde); }
+
+.marco{
+    --cor-escura: color-mix(in srgb, var(--cor) 75%, black);
+    position: relative;
+    margin-bottom: 30px;
+    padding: 24px 28px;
+    background-color: var(--color-branco);
+    border: 1px solid #ddd;
+    border-left: 6px solid var(--cor);
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.marco:last-child{
+    margin-bottom: 0;
+}
+
+.marco:hover{
+    transform: translateX(8px);
+    box-shadow: 0 12px 24px color-mix(in srgb, var(--cor) 30%, transparent);
+}
+
+/* a bolinha sobre a linha */
+.marco::before{
+    content: "";
+    position: absolute;
+    left: -42px;
+    top: 28px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: var(--cor);
+    border: 3px solid #f1f1f1;
+}
+
+.periodo{
+    display: inline-block;
+    margin-bottom: 8px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background-color: color-mix(in srgb, var(--cor) 14%, white);
+    border: 1px solid var(--cor);
+    color: var(--cor-escura);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 14px;
+}
+
+.marco h3{
+    font-size: 22px;
+    color: var(--cor-escura);
+}
+
+.marco .local{
+    margin-bottom: 8px;
+    font-weight: 700;
+    color: var(--color-azul);
+}
+
 
 /*tarefas*/
 .projetos{
@@ -612,6 +708,11 @@ footer p{
 
 /*Habilidades*/
     .habilidades{
+        padding: 30px 20px;
+    }
+
+/*Experiência*/
+    .experiencia{
         padding: 30px 20px;
     }
 /*Projetos*/
