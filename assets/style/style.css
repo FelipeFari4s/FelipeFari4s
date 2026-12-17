@@ -266,6 +266,53 @@ header:hover .navbar::after {
     max-width: 100%;
 }
 
+.botoes-inicio{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn{
+    display: inline-block;
+    padding: 12px 28px;
+    border: 2px solid var(--color-vermelho);
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 17px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: translateY(-3px);
+}
+
+.btn:focus-visible{
+    outline: 3px solid var(--color-azul-claro);
+    outline-offset: 3px;
+}
+
+.btn-principal{
+    background-color: var(--color-vermelho);
+    color: var(--color-branco);
+}
+
+.btn-principal:hover{
+    background-color: var(--color-vermelho-claro);
+    border-color: var(--color-vermelho-claro);
+}
+
+.btn-secundario{
+    background-color: transparent;
+    color: var(--color-vermelho);
+}
+
+.btn-secundario:hover{
+    background-color: var(--color-vermelho);
+    color: var(--color-branco);
+}
+
 
 
 main .Sobre{
@@ -831,6 +878,10 @@ footer p{
 
     footer .social-icons a{
         font-size: 16px;
+    }
+
+    .botoes-inicio{
+        justify-content: center;
     }
 
 }
